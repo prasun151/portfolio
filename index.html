@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasun Nandikol</title>
+    <link rel="icon" href="../Documents/dp.jpg" type="image/jpeg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Mono", "Monaco", "Menlo", "Consolas", "Courier New", monospace;
+            background-color: #f4efe6;
+            color: #111;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .layout {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 240px;
+            padding: 48px 32px;
+            position: fixed;
+            height: 100vh;
+            backface-visibility: hidden;
+        }
+
+        .profile-pic {
+            width: 200px;
+            height: auto;
+            display: block;
+            margin-bottom: 32px;
+            backface-visibility: hidden;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .nav-links a {
+            color: #d45500;
+            text-decoration: none;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .main-content {
+            flex: 1;
+            margin-left: 240px;
+            padding: 64px 80px;
+            max-width: 900px;
+        }
+
+        .greeting {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            font-size: 32px;
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+
+        .intro {
+            font-size: 16px;
+            margin-bottom: 48px;
+            line-height: 1.8;
+        }
+
+        .intro .highlight {
+            color: #d45500;
+            font-style: italic;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .intro .highlight .hover-pic {
+            display: none;
+            position: absolute;
+            left: 100%;
+            top: -50px;
+            margin-left: 12px;
+            width: 160px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .intro .highlight .hover-pic.bangalore {
+            width: 200px;
+        }
+
+        .intro .highlight .hover-pic.prasun {
+            width: 160px;
+            height: 160px;
+        }
+
+        .intro .highlight .hover-pic.prasun img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .intro .highlight .hover-pic img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .intro .highlight:hover .hover-pic {
+            display: block;
+        }
+
+        .intro .link {
+            color: #2b6cb0;
+            text-decoration: underline;
+        }
+
+        .section {
+            margin-bottom: 56px;
+        }
+
+        .section-title {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+
+        .quest-item {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .contact-line {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .contact-line a {
+            color: #2b6cb0;
+        }
+
+        .quote-box {
+            background-color: #e8e4db;
+            padding: 24px;
+            margin-top: 48px;
+            font-style: italic;
+            font-size: 14px;
+            color: #444;
+        }
+
+        @media (max-width: 768px) {
+            .layout {
+                flex-direction: column;
+            }
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                padding: 32px;
+            }
+            .profile-pic {
+                width: 150px;
+            }
+            .main-content {
+                margin-left: 0;
+                padding: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <img src="../Documents/prasun.jpg" alt="Prasun Nandikol" class="profile-pic">
+            <nav class="nav-links">
+                <a href="index.html">About</a>
+                <a href="crafts.html">Craft</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <section id="about">
+                <h1 class="greeting">hello!</h1>
+                <p class="intro">
+                    I'm <span class="highlight">Prasun<span class="hover-pic prasun"><img src="../pannu.jpeg" alt="Prasun"></span></span>, a robotics engineer by heart and data science engineer by degree. I love automating hardware systems and mess around with whatever challenge seems un-doable. I currently live in <span class="highlight">Bangalore<span class="hover-pic bangalore"><img src="../Downloads/gemini.png" alt="Bangalore"></span></span>. I'm obsessed with 2D animation and I'm a self proclaimed professional photographer. I also love playing badminton.
+                </p>
+            </section>
+
+            <section id="craft" class="section">
+                <h2 class="section-title">the stuff that has me occupied</h2>
+                <p class="quest-item">intelligent ariel workflows for UAVs</p>
+                <p class="quest-item">training Deep Neural Nets</p>
+                <p class="quest-item">too much ML math</p>
+                <p class="quest-item">understanding general Avionics</p>
+            </section>
+
+            <section id="contact" class="section">
+                <h2 class="section-title">Contact</h2>
+                <p class="contact-line">Get in touch for collaborations or just to say hi!</p>
+                <p class="contact-line"><a href="mailto:prasun7483@gmail.com">prasun7483@gmail.com</a></p>
+                <p class="contact-line">
+                    <a href="https://x.com/prasun015">X</a> / <a href="https://github.com/prasun151">GitHub</a> / <a href="https://www.linkedin.com/in/prasun-nandikol-400359292">LinkedIn</a>
+                </p>
+            </section>
+
+            <div class="quote-box">
+                "I love tampering around with whatever piques my interest, hardware and software alike."
+            </div>
+        </main>
+    </div>
+</body>
+</html>

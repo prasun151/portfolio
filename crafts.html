@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Craft - Prasun Nandikol</title>
+    <link rel="icon" href="../Documents/dp.jpg" type="image/jpeg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "SF Mono", "Monaco", "Menlo", "Consolas", "Courier New", monospace;
+            background-color: #f4efe6;
+            color: #111;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .layout {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .sidebar {
+            width: 240px;
+            padding: 48px 32px;
+            position: fixed;
+            height: 100vh;
+            backface-visibility: hidden;
+        }
+
+        .profile-pic {
+            width: 200px;
+            height: auto;
+            display: block;
+            margin-bottom: 32px;
+            backface-visibility: hidden;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .nav-links a {
+            color: #d45500;
+            text-decoration: none;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .nav-links a.active {
+            color: #d45500;
+            text-decoration: underline;
+        }
+
+        .main-content {
+            flex: 1;
+            margin-left: 240px;
+            padding: 64px 80px;
+            max-width: 900px;
+        }
+
+        .page-title {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .page-description {
+            font-size: 16px;
+            margin-bottom: 48px;
+            color: #333;
+        }
+
+        .highlight-bg {
+            background-color: #d45500;
+            color: #fff;
+            padding: 2px 6px;
+        }
+
+        .highlight-red {
+            background-color: #ff0000;
+            color: #fff;
+            padding: 2px 6px;
+        }
+
+        .project {
+            margin-bottom: 40px;
+        }
+
+        .project-statement {
+            font-size: 16px;
+            margin-bottom: 8px;
+            margin-left: 36pt;
+        }
+
+        .project-links {
+            font-size: 14px;
+            margin-bottom: 16px;
+            margin-left: 36pt;
+        }
+
+        .project-links a {
+            color: #2b6cb0;
+            text-decoration: underline;
+        }
+
+        .project-images {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-left: 36pt;
+            margin-bottom: 24px;
+        }
+
+        .project-images img {
+            max-width: 350px;
+            height: auto;
+        }
+
+        .project-images img.portrait {
+            width: 250px;
+            height: auto;
+        }
+
+        .sub-text {
+            font-size: 14px;
+            color: #666;
+            margin-left: 36pt;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+            font-size: 24px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 24px;
+            font-weight: 600;
+        }
+
+        .quest-item {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        @media (max-width: 768px) {
+            .layout {
+                flex-direction: column;
+            }
+            .sidebar {
+                position: relative;
+                width: 100%;
+                height: auto;
+                padding: 32px;
+            }
+            .profile-pic {
+                width: 150px;
+            }
+            .main-content {
+                margin-left: 0;
+                padding: 32px;
+            }
+            .project-images {
+                flex-direction: column;
+            }
+            .project-images img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <img src="../Documents/prasun.jpg" alt="Prasun Nandikol" class="profile-pic">
+            <nav class="nav-links">
+                <a href="index.html">About</a>
+                <a href="crafts.html" class="active">Craft</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h1 class="page-title">craft</h1>
+
+            <div class="project">
+                <p class="project-statement">built a <span class="highlight-bg">disaster management drone system (scanning + delivery)</span>... all inclusive team effort</p>
+                <div class="project-images">
+                    <img src="../Pictures/netra.jpeg" alt="Disaster management drone" style="max-width: 500px;">
+                </div>
+                <p class="sub-text"><strong>scanning -> ground station -> delivery</strong></p>
+                <p class="project-links">
+                    <a href="https://x.com/TSE_015/status/1970738090818842944">twitter</a>
+                </p>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">hosted a <span class="highlight-bg">Aeromodelling workshop</span> and taught 100+ students how to make a Fixed wing plane.</p>
+                <div class="project-images">
+                    <img src="../Pictures/tse1.jpeg" alt="Aeromodelling workshop 1" style="max-width: 450px;">
+                    <img src="../Pictures/tse2.jpeg" alt="Aeromodelling workshop 2" style="max-width: 450px;">
+                </div>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">built the <span class="highlight-bg">autonomous scanning and detection algorithm</span> for this (models to be used on edge devices are too tedious to train)</p>
+                <div class="project-images">
+                    <img src="../Pictures/netra2.jpeg" alt="Autonomous scanning" style="max-width: 500px;">
+                </div>
+                <p class="project-links">
+                    <a href="https://x.com/prasun015/status/1974455848505417900">twitter</a>
+                </p>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">hosted <span class="highlight-bg">Smart India Hackathon (SIH)</span> in our college campus</p>
+                <div class="project-images">
+                    <img src="../Pictures/aib1.jpeg" alt="Smart India Hackathon" style="max-width: 500px;">
+                </div>
+                <p class="project-links">
+                    <a href="https://www.instagram.com/p/DSVjTJYE4gQ/?img_index=9&igsh=dThqdTQ0cHppOHo1">instagram</a>
+                </p>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">made a <span class="highlight-bg">miniFPV drone</span> to test and tinker with RL policies...</p>
+                <div class="project-images">
+                    <img src="../Pictures/pratham.jpeg" alt="miniFPV drone 1" style="max-width: 450px;">
+                    <img src="../Pictures/tinker.jpeg" alt="miniFPV drone 2" style="max-width: 450px;">
+                </div>
+                <p class="project-links">
+                    <a href="https://x.com/prasun015/status/1949663313173922082">twitter</a>
+                </p>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">Participated in a few <span class="highlight-bg">National Level Hackathons</span>...</p>
+                <div class="project-images">
+                    <img src="../Pictures/hack.jpeg" alt="Hackathon 1" style="max-width: 450px;">
+                    <img src="../Pictures/hack2.jpeg" alt="Hackathon 2" style="max-width: 450px;">
+                    <img src="../Pictures/hack3.jpeg" alt="Hackathon 3" style="max-width: 450px;">
+                </div>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">... And a few <span class="highlight-bg">Aeromodelling/Drone Design</span> competitions</p>
+                <div class="project-images">
+                    <img src="../Pictures/addc.jpeg" alt="ADDC" style="max-width: 450px;">
+                    <img src="../Pictures/aero.jpeg" alt="Aeromodelling 1" style="max-width: 450px;">
+                    <img src="../Pictures/aero2.jpeg" alt="Aeromodelling 2" style="max-width: 450px;">
+                </div>
+                <p class="project-links">
+                    <a href="https://www.instagram.com/_soaring_eagles_/">instagram</a> / 
+                    <a href="https://x.com/TSE_015">twitter</a>
+                </p>
+            </div>
+
+            <div class="project">
+                <p class="project-statement">and a few <span class="highlight-bg">sidequests</span>..</p>
+                <div class="project-images">
+                    <img src="../Pictures/sidequest.png" alt="Sidequest 1" style="max-width: 450px;">
+                    <img src="../Pictures/sq2.jpeg" alt="Sidequest 2" style="max-width: 450px;">
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">coming up...</h2>
+                <p class="quest-item">1. a duolingo for robotics and ML, a gamified platform for learning and simulation</p>
+                <p class="quest-item">2. a firmware for smart data storage in traditional physical disks through vectorization and cloud storage based on criticality of the data</p>
+                <p class="quest-item">3. a philo agents based game of agents based off my favourite anime</p>
+                <p class="quest-item">4. an AI based kernel which runs on a raspberry pi cluster of (x) pies ¯\_(ツ)_/¯</p>
+                <p class="quest-item">5. hopefully more drones and robots...</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
